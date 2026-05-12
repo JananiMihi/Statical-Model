@@ -1,0 +1,11 @@
+"metric","value"
+"Shapiro-Wilk W",0.999832
+"Shapiro-Wilk p",0.989399
+"Skewness",0.003233
+"Excess kurtosis",-0.031403
+"Residual mean",0
+"Residual SD",1.995286
+"Residual min",-8.142764
+"Residual max",8.192614
+"N residuals",34560
+"SW subsample n",4500

@@ -1,0 +1,5 @@
+"Model","MSE","RMSE","R2"
+"LME (R baseline)",5.78887272067558,2.40600763105099,0.305629019026992
+"MERF (Python)",NA,NA,NA
+"GPBoost (Python)",NA,NA,NA
+"ODE-LSTM (Python)",NA,NA,NA
